@@ -1,1 +1,1 @@
-{"updatedAt":"2026-09-14T14:45:51.877Z","slot_w":16,"format":"tawboard/1","name":"School","place":"School","layers":{"Decoration":"AAA=","Foreground":"AAA=","TileMapLayer":"AAA=","Signs":"AAA="},"author":"someone","cells":0}
+{"name":"School","updatedAt":"2026-09-14T14:45:51.877Z","cells":0,"author":"someone","layers":{"Foreground":"AAA=","TileMapLayer":"AAA=","Decoration":"AAA=","Signs":"AAA="},"format":"tawboard/1","slot_w":16,"place":"School"}
